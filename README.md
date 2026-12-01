@@ -1,16 +1,35 @@
-## Hi there 👋
+👋 Hi, I'm Shahid Hamid Wani
 
-<!--
-**shahid-wani567/shahid-wani567** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Artificial Intelligence & Data Science Student
 
-Here are some ideas to get you started:
+University of Kashmir | Data Science Intern at Labmentix
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring Data Scientist passionate about Artificial Intelligence, Python programming, data analytics and emerging technologies.
+
+🛠️ Technical Skills
+
+- Python
+- C Programming
+- Git & GitHub
+- Data Analysis
+- Machine Learning (Learning)
+
+🚀 Projects
+
+- Python Programming Projects
+- Data Analysis Projects
+- Data Visualization Projects
+
+📖 Currently Learning
+
+- Python for Data Science
+- Data Analytics
+- Machine Learning
+
+🤝 Connect With Me
+
+"LinkedIn" (https://www.linkedin.com/in/shahid-hamid-wani-706997427/)
+
+---
+
+⭐ Learning, Building and Growing Every Day!
